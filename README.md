@@ -1,11 +1,9 @@
 # Online Store Session Explorer
 
 > **Udbhav'26** (Coding Club, IIT Guwahati, hosted on Ovuge) - AI/ML track. Submissions close Dec 6, 2026, 11:59 PM IST (repo + brief + demo video).
-> This repo starts as README + datasets; the build happens here. Framing and dataset links come from the private workspace [Arinya8/udbhav-2026](https://github.com/Arinya8/udbhav-2026) (`ai-ml/ps9-store-session-explorer`), collected Dec 4.
 
 
 **Track:** AI/ML  
-**Official PDF:** [docs/Problem Statements for Udbhav-2026 hackathon.pdf](https://github.com/Arinya8/udbhav-2026/blob/main/docs/Problem%20Statements%20for%20Udbhav-2026%20hackathon.pdf)  
 
 ## Brief (official PDF)
 
@@ -50,4 +48,5 @@ Store sessions
 - Threshold slider with precision/recall tradeoff and a lift chart
 - Feature importance and what-if edits
 - Segment view (new vs returning, device)
+
 
